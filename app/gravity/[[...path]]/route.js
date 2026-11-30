@@ -55,12 +55,36 @@ function contentTypeFor(filename) {
   return CONTENT_TYPES[extension] || 'application/octet-stream'
 }
 
+function withExternalLinksInNewTab(html) {
+  // GitHub refuses to load inside the portfolio iframe (X-Frame-Options).
+  // Source / Releases and other absolute links must leave the frame.
+  return html.replace(/<a\b([^>]*)>/gi, (tag, attrs) => {
+    if (!/\bhref\s*=\s*(["'])https?:\/\//i.test(attrs)) return tag
+    if (/\btarget\s*=/i.test(attrs)) return tag
+
+    let next = attrs
+    if (/\brel\s*=\s*(["'])(.*?)\1/i.test(next)) {
+      next = next.replace(/\brel\s*=\s*(["'])(.*?)\1/i, (_, quote, value) => {
+        const parts = new Set(value.split(/\s+/).filter(Boolean))
+        parts.add('noopener')
+        parts.add('noreferrer')
+        return `rel=${quote}${[...parts].join(' ')}${quote}`
+      })
+    } else {
+      next += ' rel="noopener noreferrer"'
+    }
+    next += ' target="_blank"'
+    return `<a${next}>`
+  })
+}
+
 function withFreshAssetUrls(text, contentType, version) {
   if (contentType.startsWith('text/html')) {
-    return text.replace(
+    const versioned = text.replace(
       /(\s(?:src|href)=["'])(?!(?:[a-z][a-z0-9+.-]*:|\/\/|#|data:))([^"'?#]+)(["'])/gi,
       `$1$2?v=${version}$3`,
     )
+    return withExternalLinksInNewTab(versioned)
   }
   if (contentType.includes('javascript')) {
     return text
