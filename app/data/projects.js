@@ -53,8 +53,7 @@ export const timeline = [
     summary:
       'Turned fragmented Excel health records for a maternal-health nonprofit in Gulu, Uganda into a Python pipeline, used Tableau dashboards for training coverage and district impact. Maintains a google sheets dashboard for tracking and visualizing data.',
     tech: ['Python', 'Pandas', 'Tableau', 'Google Sheets'],
-    href: '/projects/wotw',
-    linkLabel: 'Case study',
+    // Case study link held until there is shareable dashboard / pipeline detail.
     kind: 'experience',
     teachingSection: 'project',
     coding: 2,
@@ -65,6 +64,7 @@ export const timeline = [
     year: '2024 – 2026',
     title: 'Private Instructor',
     summary: 'Tutored calculus (AP and college-level), statistics, college computer science, elementary math, early algebra, and more.',
+    tech: ['Calculus', 'Statistics', 'Computer Science', 'Algebra'],
     kind: 'experience',
     coding: 1,
     teaching: 2,
@@ -75,6 +75,7 @@ export const timeline = [
     title: 'Encore',
     summary:
       'Shipped features and fixes on a collaborative codebase in SQL, React, HTML, and JavaScript, and took part in design and feature discussions.',
+    tech: ['SQL', 'React', 'HTML', 'JavaScript'],
     kind: 'experience',
     coding: 2,
     teaching: 0,
@@ -86,6 +87,7 @@ export const timeline = [
     context: 'Cambridge School of Weston · Weston, MA',
     summary:
       'Taught advanced high-school mathematics at a small private high-school. Worked with faculty to improve the curriculum and teaching methods.',
+    tech: ['Curriculum Design', 'Mathematics', 'LaTeX'],
     kind: 'experience',
     coding: 1,
     teaching: 2,
@@ -97,6 +99,7 @@ export const timeline = [
     context: 'B.S. Mathematics and Music · Cambridge, MA',
     summary:
       'GPA 4.8 / 5.0. Coursework included probability, linear algebra, real analysis, differential equations, complex analysis, and programming in Python.',
+    tech: ['Mathematics', 'Music', 'Python'],
     kind: 'education',
     coding: 2,
     teaching: 2,

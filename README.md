@@ -5,7 +5,7 @@ Personal portfolio site for **Gabriel Kane** (MIT B.S. Mathematics & Music). One
 ## What’s here
 
 - **Home** — objective, work by end year with projects before experiences, and skills
-- **Project pages** — the worksheet generator and expression solver (embedded from their Vercel apps), GravityChunk (embedded from `gkane1234/gravity` `website/`, the same folder Vercel project `gravity-website` deploys), and the Well on Their Way case study
+- **Project pages** — the worksheet generator and expression solver (embedded from their Vercel apps), and GravityChunk (embedded from `gkane1234/gravity` `website/`, the same folder Vercel project `gravity-website` deploys)
 
 Work entries, skills, and contact details live in [`app/data/projects.js`](./app/data/projects.js).
 
@@ -16,13 +16,13 @@ Work entries, skills, and contact details live in [`app/data/projects.js`](./app
 | 2026 | [Elementary Math Worksheet Generator](./app/projects/elementary-math) |
 | 2025 – 2026 | [Compute Shader Barnes–Hut N-Body (GravityChunk)](./app/projects/gravity) |
 | 2024 – 2026 | [Inequivalent Expression Solver](./app/projects/inequivalent) |
-| 2026 | [Maternal Health Analytics (Well on Their Way)](./app/projects/wotw) |
+| 2026 | Maternal Health Analytics (Well on Their Way) — listed on the home timeline without a case-study link until shareable data is ready |
 | 2024 – 2026 | Private instruction in calculus and statistics |
 | 2025 | Encore |
 | 2021 – 2024 | Mathematics faculty, Cambridge School of Weston |
 | 2021 | MIT, B.S. Mathematics and Music |
 
-Well on Their Way figures are omitted until real dashboard and map exports replace the old placeholders.
+Well on Their Way stays on the timeline with skills, but the case-study page is unlinked until real dashboard and map exports are ready.
 
 ## Stack
 
