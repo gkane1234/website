@@ -1,6 +1,6 @@
 import { timeline } from '../../data/projects'
 
-const entry = timeline.find((item) => item.href === '/projects/wotw')
+const entry = timeline.find((item) => item.id === 'wotw')
 
 export const metadata = {
   title: 'Maternal Health Analytics — Well on Their Way',
