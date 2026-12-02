@@ -143,5 +143,5 @@ export const contact = {
   linkedinLabel: 'linkedin.com/in/gabriel-kane',
   location: 'Los Angeles, CA',
   objective:
-    'MIT Mathematics graduate transitioning from mathematics education into software engineering—building full-stack web apps, GPU compute pipelines, combinatorial engines, and data systems.',
+    'Software development, teaching, and data analytics. Using quantitative skills, a knack for distilling data and knowledge into key insights, and a joy for tough challenges.',
 }
