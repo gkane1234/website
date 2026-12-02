@@ -12,15 +12,15 @@ const inter = Inter({
 export const metadata = {
   metadataBase: new URL('https://gabriel-kane.com'),
   title: {
-    default: 'Gabriel Kane — Software Engineer & Data Scientist',
+    default: 'Gabriel Kane',
     template: '%s · Gabriel Kane',
   },
   description:
-    'MIT Mathematics graduate building GPU simulations, ML-calibrated educational software, combinatorial solvers, and data pipelines.',
+    'MIT Mathematics graduate building GPU simulations, educational software, combinatorial solvers, and data pipelines.',
   openGraph: {
-    title: 'Gabriel Kane — Software Engineer & Data Scientist',
+    title: 'Gabriel Kane',
     description:
-      'MIT Mathematics graduate building GPU simulations, ML-calibrated educational software, combinatorial solvers, and data pipelines.',
+      'MIT Mathematics graduate building GPU simulations, educational software, combinatorial solvers, and data pipelines.',
     url: 'https://gabriel-kane.com',
     siteName: 'Gabriel Kane',
     type: 'website',
