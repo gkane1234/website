@@ -8,7 +8,9 @@ export default function SiteFooter() {
   // Full-bleed embeds hide the footer; the case-study page keeps site chrome.
   if (
     pathname?.startsWith('/resume') ||
+    pathname === '/projects/gmath' ||
     pathname === '/projects/elementary-math' ||
+    pathname === '/projects/gravity' ||
     pathname === '/projects/inequivalent'
   ) {
     return null

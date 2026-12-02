@@ -1,35 +1,46 @@
 import Link from 'next/link'
 import { timeline } from '../data/projects'
 
-function TimelineLink({ item }) {
-  if (!item.href) return null
-
-  // External sites and static documents need a full navigation.
-  // Client-side Link only resolves App Router paths.
-  if (item.external || item.document) {
-    const newTab = item.external
-    return (
-      <a
-        className="timeline-link"
-        href={item.href}
-        {...(newTab ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-      >
-        {item.linkLabel}
-      </a>
-    )
-  }
+function TimelineActions({ item }) {
+  if (!item.href && !item.repo) return null
 
   return (
-    <Link className="timeline-link" href={item.href}>
-      {item.linkLabel}
-    </Link>
+    <div className="timeline-actions">
+      {item.href ? (
+        item.external || item.document ? (
+          <a
+            className="timeline-link"
+            href={item.href}
+            {...(item.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+          >
+            {item.linkLabel}
+          </a>
+        ) : (
+          <Link className="timeline-link" href={item.href}>
+            {item.linkLabel}
+          </Link>
+        )
+      ) : null}
+      {item.repo ? (
+        <a
+          className="timeline-link timeline-link-secondary"
+          href={item.repo}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+      ) : null}
+    </div>
   )
 }
 
-export default function Timeline() {
+export default function Timeline({ kinds }) {
+  const items = kinds ? timeline.filter((item) => kinds.includes(item.kind)) : timeline
+
   return (
     <ol className="timeline">
-      {timeline.map((item) => (
+      {items.map((item) => (
         <li key={item.id} id={item.id}>
           <span className="timeline-year">{item.year}</span>
           <div>
@@ -45,7 +56,7 @@ export default function Timeline() {
                 ))}
               </div>
             ) : null}
-            <TimelineLink item={item} />
+            <TimelineActions item={item} />
           </div>
         </li>
       ))}

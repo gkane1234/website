@@ -14,7 +14,18 @@ export default function Nav() {
       </Link>
       <ul className="nav-links">
         <li>
-          <Link href="/#work">Work</Link>
+          <Link href="/#projects">Projects</Link>
+        </li>
+        <li>
+          <Link href="/#experience">Experience</Link>
+        </li>
+        <li>
+          <Link href="/#skills">Skills</Link>
+        </li>
+        <li>
+          <a href="/gabriel-kane-coding.pdf" className="nav-resume">
+            Resume
+          </a>
         </li>
       </ul>
     </nav>

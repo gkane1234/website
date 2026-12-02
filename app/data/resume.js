@@ -6,9 +6,12 @@ export const resumeProfile = {
   phone: '(703) 901-5591',
   email: contact.email,
   github: contact.github,
-  githubLabel: 'https://github.com/gkane1234/',
-  location: 'Los Angeles, 90025',
+  githubLabel: 'github.com/gkane1234',
+  linkedin: contact.linkedin,
+  linkedinLabel: 'linkedin.com/in/gabriel-kane',
+  location: 'Los Angeles, CA 90025',
   site: 'https://gabriel-kane.com',
+  siteLabel: 'gabriel-kane.com',
 }
 
 function blankEntry() {
@@ -135,19 +138,23 @@ function skillLine(source) {
   return [...primarySkills, ...otherSkills].join(', ')
 }
 
+function parseSkillLines(raw) {
+  return lines(raw).map((line) => {
+    const index = line.indexOf(':')
+    if (index === -1) return { label: '', text: line }
+    return {
+      label: line.slice(0, index).trim(),
+      text: line.slice(index + 1).trim(),
+    }
+  })
+}
+
 function skillBlocks(audience, source) {
   if (audience === 'teaching' && source?.teaching?.skills?.trim()) {
-    return lines(source.teaching.skills).map((line) => {
-      const index = line.indexOf(':')
-      if (index === -1) return { label: '', text: line }
-      return {
-        label: line.slice(0, index).trim(),
-        text: line.slice(index + 1).trim(),
-      }
-    })
+    return parseSkillLines(source.teaching.skills)
   }
   const codingSkills = source?.coding?.skills?.trim()
-  if (audience === 'teaching' && codingSkills) return [{ label: '', text: codingSkills }]
+  if (codingSkills) return parseSkillLines(codingSkills)
   return [{ label: '', text: skillLine(source) }]
 }
 

@@ -15,7 +15,7 @@
 }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-inter), 'Inter', system-ui, -apple-system, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
@@ -48,7 +48,8 @@ a {
 
 .nav-links {
   display: flex;
-  gap: 2rem;
+  align-items: center;
+  gap: 1.5rem;
   list-style: none;
 }
 
@@ -62,6 +63,11 @@ a {
 .nav-links a:hover,
 .nav-links a.active {
   color: var(--text);
+}
+
+.nav-links a.nav-resume {
+  color: var(--accent);
+  font-weight: 600;
 }
 
 a:focus-visible {
@@ -86,7 +92,7 @@ a:focus-visible {
 
 .hero-home {
   padding: 4rem 2rem 3rem;
-  max-width: 760px;
+  max-width: 840px;
 }
 
 .hero-location {
@@ -101,7 +107,12 @@ a:focus-visible {
   color: var(--text-muted);
   font-size: 0.95rem;
   margin: -0.35rem 0 1.1rem;
-  line-height: 1.5;
+  line-height: 1.6;
+}
+
+.hero-contact a,
+.hero-contact-item {
+  white-space: nowrap;
 }
 
 .hero-contact a {
@@ -589,9 +600,15 @@ a:focus-visible {
   color: var(--text-muted);
 }
 
+.timeline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.85rem;
+}
+
 .timeline-link {
   display: inline-block;
-  margin-top: 0.85rem;
   background: var(--accent);
   color: #fff;
   padding: 0.45rem 0.95rem;
@@ -599,12 +616,25 @@ a:focus-visible {
   font-weight: 600;
   font-size: 0.9rem;
   line-height: 1.2;
-  transition: background 0.2s;
+  border: 1px solid transparent;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
 }
 
 .timeline-link:hover {
   background: var(--accent-hover);
   color: #fff;
+}
+
+.timeline-link-secondary {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.timeline-link-secondary:hover {
+  background: var(--bg);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 /* Embedded project apps */
@@ -615,14 +645,34 @@ a:focus-visible {
   background: var(--bg);
 }
 
+.embed-page-dark {
+  background: #0c0b09;
+}
+
 .embed-intro {
   flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
   padding: 0.7rem 1.5rem;
   background: var(--surface);
   border-bottom: 1px solid var(--border);
   color: var(--text-muted);
   font-size: 0.92rem;
   line-height: 1.45;
+}
+
+.embed-repo-link {
+  flex: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.embed-repo-link:hover {
+  text-decoration: underline;
 }
 
 .embed-year {
@@ -638,6 +688,10 @@ a:focus-visible {
   min-height: 0;
   border: 0;
   background: #fff;
+}
+
+.project-embed-frame-dark {
+  background: #0c0b09;
 }
 
 /* Case study pages */

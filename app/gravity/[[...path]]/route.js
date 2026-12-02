@@ -100,15 +100,22 @@ function withFreshAssetUrls(text, contentType, version) {
   return text
 }
 
-export async function GET(_request, { params }) {
+export async function GET(request, { params }) {
   const relativePath = upstreamPath(params.path)
   if (!relativePath) {
     return new Response('Not found', { status: 404, headers: RESPONSE_HEADERS })
   }
 
+  const upstreamHeaders = {}
+  const range = request.headers.get('range')
+  if (range) upstreamHeaders.Range = range
+
   let source
   try {
-    source = await fetch(`${UPSTREAM_ROOT}/${relativePath}`, { cache: 'no-store' })
+    source = await fetch(`${UPSTREAM_ROOT}/${relativePath}`, {
+      cache: 'no-store',
+      headers: upstreamHeaders,
+    })
   } catch {
     return new Response('GravityChunk source is unavailable.', {
       status: 502,
@@ -119,7 +126,7 @@ export async function GET(_request, { params }) {
   if (source.status === 404) {
     return new Response('Not found', { status: 404, headers: RESPONSE_HEADERS })
   }
-  if (!source.ok) {
+  if (!source.ok && source.status !== 206) {
     return new Response('GravityChunk source is unavailable.', {
       status: 502,
       headers: RESPONSE_HEADERS,
@@ -131,6 +138,15 @@ export async function GET(_request, { params }) {
   )
   const contentType = contentTypeFor(filename)
   const version = Date.now().toString(36)
+  const headers = {
+    ...RESPONSE_HEADERS,
+    'Content-Type': contentType,
+  }
+  for (const h of ['accept-ranges', 'content-range', 'content-length']) {
+    const val = source.headers.get(h)
+    if (val) headers[h] = val
+  }
+
   let body
   if (
     contentType.startsWith('text/') ||
@@ -139,15 +155,13 @@ export async function GET(_request, { params }) {
   ) {
     const text = await source.text()
     body = withFreshAssetUrls(text, contentType, version)
+    delete headers['content-length']
   } else {
     body = await source.arrayBuffer()
   }
 
   return new Response(body, {
-    status: 200,
-    headers: {
-      ...RESPONSE_HEADERS,
-      'Content-Type': contentType,
-    },
+    status: source.status === 206 ? 206 : 200,
+    headers,
   })
 }

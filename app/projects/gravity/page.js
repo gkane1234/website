@@ -1,24 +1,34 @@
 import { timeline } from '../../data/projects'
 
-const entry = timeline.find((item) => item.href === '/projects/gravity')
+const entry = timeline.find((item) => item.id === 'nbody')
 
 export const metadata = {
-  title: 'Compute Shader Barnes–Hut N-Body',
+  title: 'GravityChunk — Compute Shader Barnes–Hut N-Body',
   description:
-    'Real-time Barnes–Hut n-body simulation with compute shaders on the GPU.',
+    'GPU-only Barnes–Hut N-body simulator across 18 hand-written GLSL compute shaders with Java/LWJGL and a custom NASA SPICE parser.',
 }
 
 export default function GravityProject() {
   return (
-    <div className="embed-page">
-      <p className="embed-intro">
-        <span className="embed-year">{entry.year}</span>
-        {entry.summary}
-      </p>
+    <div className="embed-page embed-page-dark">
+      <div className="embed-intro">
+        <p>
+          <span className="embed-year">{entry.year}</span>
+          {entry.summary}
+        </p>
+        <a
+          className="embed-repo-link"
+          href={entry.repo}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub ↗
+        </a>
+      </div>
       <iframe
         src="/gravity/index.html"
         title="GravityChunk"
-        className="project-embed-frame"
+        className="project-embed-frame project-embed-frame-dark"
         allow="clipboard-write"
       />
     </div>

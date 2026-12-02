@@ -17,14 +17,27 @@ export default function Home() {
             {contact.linkedinLabel}
           </a>
           <span aria-hidden="true"> · </span>
-          <span>{contact.location}</span>
+          <span className="hero-contact-item">{contact.location}</span>
         </p>
         <p className="tagline">{contact.objective}</p>
+        <div className="hero-actions">
+          <a className="cta" href="#projects">
+            View Projects
+          </a>
+          <a className="cta cta-secondary" href="/gabriel-kane-coding.pdf">
+            Coding Resume (PDF)
+          </a>
+        </div>
       </section>
 
-      <section id="work" className="home-section container">
-        <h2 className="section-title">Work</h2>
-        <Timeline />
+      <section id="projects" className="home-section container">
+        <h2 className="section-title">Featured Projects</h2>
+        <Timeline kinds={['project']} />
+      </section>
+
+      <section id="experience" className="home-section container">
+        <h2 className="section-title">Experience &amp; Education</h2>
+        <Timeline kinds={['experience', 'education']} />
       </section>
 
       <section id="skills" className="home-section container">

@@ -1,8 +1,44 @@
 {
   "coding": {
-    "objective": "",
-    "skills": "",
-    "entries": {}
+    "objective": "Software engineer and MIT Mathematics graduate (4.8/5.0) building GPU/systems simulations, ML-calibrated full-stack applications, combinatorial solvers, and data pipelines.",
+    "skills": "Languages: Python, Java, JavaScript, TypeScript, SQL, GLSL\nFrameworks & Tools: Next.js, React, FastAPI, Pandas, scikit-learn, OpenGL / LWJGL, KaTeX, Stripe, Git, GitHub Actions\nData & Analytics: Tableau, QGIS, ETL Pipelines, Statistical Modeling, LaTeX, Google Sheets",
+    "entries": {
+      "wotw": {
+        "title": "Data Analytics & Pipeline Engineer, Well on Their Way (Nonprofit, Gulu, Uganda)",
+        "degree": "",
+        "bullets": "Built a repeatable Python/Pandas ETL pipeline unifying fragmented Excel health databanks into analysis-ready tables with population denominators and coverage metrics.\nCleaned subcounty spatial boundaries in QGIS (GeoJSON) and built interactive Tableau and Google Sheets dashboards tracking VHT training coverage and district impact."
+      },
+      "encore": {
+        "title": "Software Engineer (Contributor), Encore (Early-Stage Startup Prototype)",
+        "degree": "",
+        "bullets": "Implemented full-stack features and bug fixes across a collaborative React, JavaScript, HTML, and SQL codebase via pull requests and code reviews.\nPartnered with the founder on architecture, schema, and feature design iterations for a pre-launch product."
+      },
+      "private-instructor": {
+        "title": "Private Instructor — Mathematics & Computer Science",
+        "degree": "",
+        "bullets": "Taught AP/college calculus, linear algebra, statistics, college computer science, and competition math (AMC) one-on-one."
+      },
+      "faculty": {
+        "title": "Mathematics Faculty, Cambridge School of Weston, Weston, MA",
+        "degree": "",
+        "bullets": "Taught advanced high school mathematics, co-designed curriculum with faculty, and authored custom assessments and visualizations in Python and LaTeX."
+      },
+      "worksheet": {
+        "title": "Gmath — Adaptive Math Worksheet Generator",
+        "degree": "",
+        "bullets": "Architected a full-stack Next.js and Python/FastAPI platform generating printable Grade 6–Calculus worksheets across 615 problem types with KaTeX, SVG diagrams, Auth.js, and Stripe Checkout.\nTrained forward effort models (Pearson r ≈ 0.91–0.94 across 33,000+ labeled rows) and inverse parameter search to calibrate continuous difficulty (D ∈ [0, 25]); built an eval-driven agentic QA workflow with automated PR sample verification."
+      },
+      "nbody": {
+        "title": "GravityChunk — GPU Barnes–Hut N-Body Simulator",
+        "degree": "",
+        "bullets": "Implemented an 18-kernel GLSL compute-shader Barnes–Hut pipeline (63-bit Morton codes, GPU radix sort, Karras binary radix tree, parallel merges/collisions) with a Java/LWJGL engine and custom OpenGL UI—running galaxy mergers at 140+ FPS and scaling to tens of millions of bodies (~10 FPS).\nBuilt a from-scratch NASA JPL SPICE (.bsp) binary ephemeris parser in Java with JUnit 5 test coverage."
+      },
+      "inequivalent": {
+        "title": "Inequivalent Expression Solver",
+        "degree": "",
+        "bullets": "Built streaming combinatorial expression engines in Java and JavaScript Web Workers (ComSearch DFS) solving 24-game and Countdown puzzles up to n = 8 (1.15B forms) with O(1) memory, 0/1 identity deduplication, and exact rational difficulty scoring.\nEngineered a contiguous long[] bit-packed compression format for an earlier n = 7 indexed solver, cutting storage from 1.7 GB to 100 MB and load time from 20 s to 100 ms."
+      }
+    }
   },
   "teaching": {
     "objective": "",
@@ -29,14 +65,14 @@
         "bullets": "Standardized fragmented health datasets using Python and SQL\nBuilt interactive Tableau dashboards to track impact"
       },
       "worksheet": {
-        "title": "Math Worksheet Generator",
+        "title": "Gmath — Adaptive Math Worksheet Generator",
         "degree": "",
-        "bullets": "Built 160,000 line Python question engine and TypeScript app that generate printable Grade 6 through Calculus worksheets across 600+ problem types.\nTrained effort models (Pearson r ≈ 0.91–0.94) so continuous difficulty follows predicted student effort."
+        "bullets": "Built a Python question engine and TypeScript/Next.js web app generating printable Grade 6 through Calculus worksheets across 615 problem types.\nTrained effort models (Pearson r ≈ 0.91–0.94) so continuous difficulty follows predicted student effort."
       },
       "nbody": {
-        "title": "Barnes Hut N-Body Simulation",
+        "title": "GravityChunk — Barnes–Hut N-Body Simulation",
         "degree": "",
-        "bullets": "Built and optimized ~5000 line simulation using compute shaders\nEnabled real-time simulation of 10s of millions of particles through algorithmic optimization"
+        "bullets": "Built and optimized a GPU-only N-body simulation using 18 GLSL compute shaders and Java/LWJGL\nAchieved 140+ FPS on multi-million-body galaxy mergers and scaled to tens of millions of bodies (~10 FPS)"
       }
     }
   }

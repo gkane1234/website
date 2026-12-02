@@ -49,13 +49,19 @@ export default function ResumeDocument({ resume }) {
         <header className="resume-top">
           <h1>{resume.profile.name}</h1>
           <p className="resume-contact">
+            <span>{resume.profile.location}</span>
+            {' | '}
             <span>{resume.profile.phone}</span>
             {' | '}
             <a href={`mailto:${resume.profile.email}`}>{resume.profile.email}</a>
+          </p>
+          <p className="resume-place">
+            <a href={resume.profile.site}>{resume.profile.siteLabel}</a>
             {' | '}
             <a href={resume.profile.github}>{resume.profile.githubLabel}</a>
+            {' | '}
+            <a href={resume.profile.linkedin}>{resume.profile.linkedinLabel}</a>
           </p>
-          <p className="resume-place">{resume.profile.location}</p>
         </header>
 
         {resume.objective ? (
