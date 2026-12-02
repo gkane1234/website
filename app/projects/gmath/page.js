@@ -5,7 +5,7 @@ const entry = timeline.find((item) => item.id === 'worksheet')
 export const metadata = {
   title: 'Gmath — Adaptive Math Worksheet Generator',
   description:
-    'Generate printable math worksheets across 615 problem types (Grade 6–Calculus) with ML-calibrated continuous difficulty.',
+    'Full-stack Next.js and Python/FastAPI math worksheet platform across 615 problem types (Grade 6–Calculus) with an autonomous eval-driven agentic QA workflow.',
 }
 
 export default function GmathProject() {

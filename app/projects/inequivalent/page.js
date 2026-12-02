@@ -5,7 +5,7 @@ const entry = timeline.find((item) => item.id === 'inequivalent')
 export const metadata = {
   title: 'Inequivalent Expression Solver',
   description:
-    'Combinatorial engine enumerating algebraically inequivalent expressions for 24-game and Countdown puzzles up to 8 inputs.',
+    'General combinatorial engine enumerating algebraically inequivalent expressions for arbitrary n variables over +, −, ×, ÷ at ~250M expressions/sec.',
 }
 
 export default function InequivalentProject() {

@@ -1,7 +1,7 @@
 {
   "coding": {
-    "objective": "Software engineer and MIT Mathematics graduate (4.8/5.0) building GPU/systems simulations, ML-calibrated full-stack applications, combinatorial solvers, and data pipelines.",
-    "skills": "Languages: Python, Java, JavaScript, TypeScript, SQL, GLSL\nFrameworks & Tools: Next.js, React, FastAPI, Pandas, scikit-learn, OpenGL / LWJGL, KaTeX, Stripe, Git, GitHub Actions\nData & Analytics: Tableau, QGIS, ETL Pipelines, Statistical Modeling, LaTeX, Google Sheets",
+    "objective": "MIT Mathematics graduate (4.8/5.0) transitioning from mathematics education into software engineering—bringing quantitative rigor, clear technical communication, and hands-on experience shipping full-stack web apps, GPU compute pipelines, and data systems.",
+    "skills": "Languages: Python, Java, JavaScript, TypeScript, SQL, GLSL\nFrameworks & Tools: Next.js, React, FastAPI, Pandas, OpenGL / LWJGL, KaTeX, Stripe, Git, GitHub Actions\nData & Analytics: Tableau, QGIS, ETL Pipelines, Statistical Modeling, LaTeX, Google Sheets",
     "entries": {
       "wotw": {
         "title": "Data Analytics & Pipeline Engineer, Well on Their Way (Nonprofit, Gulu, Uganda)",
@@ -26,17 +26,17 @@
       "worksheet": {
         "title": "Gmath — Adaptive Math Worksheet Generator",
         "degree": "",
-        "bullets": "Architected a full-stack Next.js and Python/FastAPI platform generating printable Grade 6–Calculus worksheets across 615 problem types with KaTeX, SVG diagrams, Auth.js, and Stripe Checkout.\nTrained forward effort models (Pearson r ≈ 0.91–0.94 across 33,000+ labeled rows) and inverse parameter search to calibrate continuous difficulty (D ∈ [0, 25]); built an eval-driven agentic QA workflow with automated PR sample verification."
+        "bullets": "Architected a full-stack Next.js and Python/FastAPI platform generating printable Grade 6–Calculus worksheets across 615 problem types on a continuous difficulty scale, with KaTeX, SVG diagrams, Auth.js, and Stripe Checkout.\nBuilt an autonomous agentic improvement framework (BACKLOG.md, QUALITY_RUBRIC.md, DISAGREEMENT_LOG.md) pairing isolated-branch implementation with an independent quality judge and CI sample generation (pr-verify.yml), continuously refining generators and updating rubric criteria from human feedback."
       },
       "nbody": {
         "title": "GravityChunk — GPU Barnes–Hut N-Body Simulator",
         "degree": "",
-        "bullets": "Implemented an 18-kernel GLSL compute-shader Barnes–Hut pipeline (63-bit Morton codes, GPU radix sort, Karras binary radix tree, parallel merges/collisions) with a Java/LWJGL engine and custom OpenGL UI—running galaxy mergers at 140+ FPS and scaling to tens of millions of bodies (~10 FPS).\nBuilt a from-scratch NASA JPL SPICE (.bsp) binary ephemeris parser in Java with JUnit 5 test coverage."
+        "bullets": "Implemented a GPU-only Barnes–Hut N-body simulator across 18 hand-written GLSL compute shaders (63-bit Morton codes, GPU radix sort, Karras binary radix tree, parallel merges/collisions) with a Java/LWJGL engine and custom immediate-mode OpenGL/GLFW UI.\nEngineered GPU memory and throughput optimizations—two-bucket dead-slot compaction, dynamic inlier bounding boxes, spatial-locality sorting, lock-based parallel merging without CPU readbacks, and 100k-body chunked streaming—achieving 140+ FPS on multi-million-body mergers and scaling to tens of millions of bodies (~10 FPS)."
       },
       "inequivalent": {
         "title": "Inequivalent Expression Solver",
         "degree": "",
-        "bullets": "Built streaming combinatorial expression engines in Java and JavaScript Web Workers (ComSearch DFS) solving 24-game and Countdown puzzles up to n = 8 (1.15B forms) with O(1) memory, 0/1 identity deduplication, and exact rational difficulty scoring.\nEngineered a contiguous long[] bit-packed compression format for an earlier n = 7 indexed solver, cutting storage from 1.7 GB to 100 MB and load time from 20 s to 100 ms."
+        "bullets": "Implemented a general combinatorial engine in Java and JavaScript Web Workers enumerating algebraically inequivalent expressions for arbitrary n variables over {+, −, ×, ÷} (validated against an independent OEIS A140606 counter)—using streaming recursive DFS, bounded-pool parallelism, and eval-during-generate with zero-allocation misses to evaluate ~250M expressions/sec on consumer hardware.\nEngineered an earlier bit-packed long[] index compressing the n = 7 set from 1.7 GB to 100 MB and load time from 20 s to 100 ms, plus 0/1 identity deduplication and rational difficulty scoring for generalized target-number puzzles (e.g., 24-game, Countdown)."
       }
     }
   },
@@ -67,7 +67,7 @@
       "worksheet": {
         "title": "Gmath — Adaptive Math Worksheet Generator",
         "degree": "",
-        "bullets": "Built a Python question engine and TypeScript/Next.js web app generating printable Grade 6 through Calculus worksheets across 615 problem types.\nTrained effort models (Pearson r ≈ 0.91–0.94) so continuous difficulty follows predicted student effort."
+        "bullets": "Built a Python question engine and TypeScript/Next.js web app generating printable Grade 6 through Calculus worksheets across 615 problem types.\nBuilt an autonomous eval-driven QA loop that tests and refines generated questions against a human-calibrated pedagogical rubric."
       },
       "nbody": {
         "title": "GravityChunk — Barnes–Hut N-Body Simulation",

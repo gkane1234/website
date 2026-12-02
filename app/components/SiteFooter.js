@@ -27,8 +27,6 @@ export default function SiteFooter() {
           {contact.linkedinLabel}
         </a>
         <span>{contact.location}</span>
-        <a href="/gabriel-kane-coding.pdf">Coding resume</a>
-        <a href="/gabriel-kane-teaching.pdf">Teaching resume</a>
       </div>
     </footer>
   )

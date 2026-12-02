@@ -5,7 +5,7 @@ const entry = timeline.find((item) => item.id === 'nbody')
 export const metadata = {
   title: 'GravityChunk — Compute Shader Barnes–Hut N-Body',
   description:
-    'GPU-only Barnes–Hut N-body simulator across 18 hand-written GLSL compute shaders with Java/LWJGL and a custom NASA SPICE parser.',
+    'GPU-only Barnes–Hut N-body simulator across 18 hand-written GLSL compute shaders with Java/LWJGL and GPU memory/throughput optimizations.',
 }
 
 export default function GravityProject() {

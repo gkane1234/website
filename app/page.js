@@ -24,9 +24,6 @@ export default function Home() {
           <a className="cta" href="#projects">
             View Projects
           </a>
-          <a className="cta cta-secondary" href="/gabriel-kane-coding.pdf">
-            Coding Resume (PDF)
-          </a>
         </div>
       </section>
 

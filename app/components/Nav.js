@@ -22,11 +22,6 @@ export default function Nav() {
         <li>
           <Link href="/#skills">Skills</Link>
         </li>
-        <li>
-          <a href="/gabriel-kane-coding.pdf" className="nav-resume">
-            Resume
-          </a>
-        </li>
       </ul>
     </nav>
   )

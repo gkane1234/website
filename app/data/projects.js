@@ -7,8 +7,8 @@ export const timeline = [
     year: '2026',
     title: 'Gmath — Adaptive Math Worksheet Generator',
     summary:
-      'Full-stack Next.js and Python/FastAPI platform generating printable worksheets across 615 problem types (Grade 6 through Calculus), using ML effort models (r ≈ 0.91–0.94) to calibrate continuous difficulty, with KaTeX/SVG rendering, Stripe billing, and an eval-driven agentic QA workflow.',
-    tech: ['Next.js', 'Python', 'FastAPI', 'ML Calibration', 'KaTeX', 'Stripe'],
+      'Full-stack Next.js and Python/FastAPI platform generating printable worksheets across 615 problem types (Grade 6 through Calculus) on a continuous difficulty scale, with KaTeX/SVG rendering, Stripe billing, and an autonomous eval-driven agentic learning loop that continuously improves generators from human feedback.',
+    tech: ['Next.js', 'Python', 'FastAPI', 'Agentic QA Loop', 'KaTeX', 'Stripe'],
     href: '/projects/gmath',
     linkLabel: 'Open Live App',
     repo: 'https://github.com/gkane1234/elementary_math',
@@ -21,8 +21,8 @@ export const timeline = [
     year: '2025 – 2026',
     title: 'GravityChunk — Compute Shader Barnes–Hut N-Body',
     summary:
-      'GPU-only Barnes–Hut N-body simulator across 18 hand-written GLSL compute shaders (63-bit Morton codes, GPU radix sort, Karras binary radix tree) with a Java/LWJGL host engine, custom OpenGL setup UI, and NASA SPICE .bsp ephemeris parser—running multi-million-body galaxy mergers at 140+ FPS and scaling to tens of millions of bodies (~10 FPS).',
-    tech: ['GLSL Compute Shaders', 'OpenGL', 'Java', 'LWJGL', 'NASA SPICE'],
+      'GPU-only Barnes–Hut N-body simulator across 18 hand-written GLSL compute shaders (63-bit Morton codes, GPU radix sort, Karras binary radix tree, lock-based parallel merging, and dead-slot compaction) with a Java/LWJGL engine and custom OpenGL UI—running multi-million-body galaxy mergers at 140+ FPS and scaling to tens of millions of bodies (~10 FPS).',
+    tech: ['GLSL Compute Shaders', 'OpenGL', 'Java', 'LWJGL', 'GPU Optimization'],
     href: '/projects/gravity',
     linkLabel: 'Open Overview',
     repo: 'https://github.com/gkane1234/gravity',
@@ -35,7 +35,7 @@ export const timeline = [
     year: '2024 – 2026',
     title: 'Inequivalent Expression Solver',
     summary:
-      'Combinatorial engine in Java and JavaScript Web Workers enumerating algebraically inequivalent expressions to solve 24-game and Countdown-style puzzles up to 8 inputs (1.15B forms)—pairing a zero-storage streaming ComSearch DFS with a custom bit-packed index (1.7 GB → 100 MB, 20 s → 100 ms load) and exact rational difficulty scoring.',
+      'General combinatorial engine in Java and JavaScript Web Workers enumerating algebraically inequivalent expressions for arbitrary n variables over +, −, ×, ÷ (generalizing target-number puzzles like 24-game and Countdown)—using streaming recursive DFS with zero-allocation misses to evaluate ~250M expressions/sec on consumer hardware, alongside an earlier bit-packed index (1.7 GB → 100 MB, 20 s → 100 ms load).',
     tech: ['Java', 'JavaScript', 'Web Workers', 'Python', 'Combinatorics'],
     href: '/projects/inequivalent',
     linkLabel: 'Open Live Solver',
@@ -121,7 +121,6 @@ export const primarySkills = [
   'Next.js / React',
   'FastAPI',
   'Pandas',
-  'scikit-learn',
   'OpenGL / LWJGL',
   'Tableau',
   'Git / GitHub Actions',
@@ -144,5 +143,5 @@ export const contact = {
   linkedinLabel: 'linkedin.com/in/gabriel-kane',
   location: 'Los Angeles, CA',
   objective:
-    'MIT Mathematics graduate building GPU simulations, ML-calibrated educational software, combinatorial solvers, and data pipelines.',
+    'MIT Mathematics graduate transitioning from mathematics education into software engineering—building full-stack web apps, GPU compute pipelines, combinatorial engines, and data systems.',
 }

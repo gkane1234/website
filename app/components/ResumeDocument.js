@@ -66,7 +66,7 @@ export default function ResumeDocument({ resume }) {
 
         {resume.objective ? (
           <section>
-            <h2>Objective</h2>
+            <h2>{resume.audience === 'coding' ? 'Summary' : 'Objective'}</h2>
             <p className="resume-objective">{resume.objective}</p>
           </section>
         ) : null}
